@@ -1,4 +1,7 @@
-peer1
-peer2
-index.exe
-peer.exe
+index
+peer
+*.exe
+*.o
+peer1/
+peer2/
+peer3/
